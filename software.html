@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Moeeza Ansari - Personal Portfolio">
+    <meta name="keywords" content="moeeza ansari, computer engineer, portfolio, Web development, Machine Learning, Python, Full stack development">
+    <meta name="author" content="Moeeza Ansari">
+    <!-- SITE TITLE -->
+    <title>Moeeza Ansari - Personal Portfolio</title>			
+    <!-- Latest Bootstrap min CSS -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link href="assets/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet">  
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/themify-icons.css">
+    <!-- owl carousel Css-->
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">	
+    <!-- MAGNIFIC CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">	
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <!-- animate text Css-->
+    <link rel="stylesheet" href="assets/css/animated-headline.css">			
+    <!-- slicknav Css-->
+    <link rel="stylesheet" href="assets/css/slicknav.css">			
+    <!-- animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.css">		
+    <!-- Style CSS -->									
+    <link rel="stylesheet" href="assets/css/style-light.css" />	
+    <!-- CSS FOR COLOR SWITCHER -->
+    <link rel="stylesheet" href="assets/css/switcher/switcher.css"> 	
+    <link rel="stylesheet" href="assets/css/switcher/light/style1.css" id="colors">			
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.js"></script>
+    <![endif]-->
+    <style>
+        .plus_btn {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--main-color); /* Matches the blue circle */
+            border-radius: 50%;
+            text-align: center;
+            line-height: 36px;
+            color: var(--main-color); /* Matches the plus sign color */
+            transition: all 0.3s ease;
+        }
+        .plus_btn:hover {
+            background-color: var(--main-color);
+            color: var(--white-color);
+        }
+        .plus_btn .ti-plus {
+            font-size: 20px;
+        }
+        .single_portfolio_design {
+            height: 100%; /* Ensure full height of the container */
+            display: flex;
+            flex-direction: column;
+            min-height: 350px; /* Set a minimum height for consistency */
+        }
+        .port_img {
+            flex: 1; /* Allow image/video to take available space */
+            min-height: 200px; /* Minimum height for images/videos */
+            overflow: hidden;
+        }
+        .port_img img, .port_img video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensure images/videos scale properly */
+        }
+        .port_content {
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- START NAVBAR -->  
+    <div id="navigation" class="fixed-top navbar-light bg-faded site-navigation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2 col-md-3 col-sm-4">
+                    <div class="site-logo">
+                        <a href="index-light.html"><img src="assets/img/logo-white.png" alt=""></a>          				        				
+                    </div>
+                </div><!-- END Col -->
+                <div class="col-lg-7 col-md-9 col-sm-8">
+                    <div class="header_right ">
+                        <nav id="main-menu" class="ms-auto">
+                            <ul>
+                                <li><a class="nav-link" href="index-light.html">Home</a></li>
+                                <li><a class="nav-link" href="index-light.html">About</a></li>
+                                <li><a class="nav-link" href="index-light.html">Skills</a></li>
+                                <li><a class="nav-link" href="index-light.html">Projects</a></li>
+                                <li><a class="nav-link" href="index-light.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                        <div id="mobile_menu"></div>
+                    </div>
+                </div><!-- END Col -->
+                <div class="col-lg-3 col-md-3 col-sm-8">
+                    <div class="call_to_action">
+                        <a class="btn_all" href="#contact">Hire Me</a>
+                    </div><!-- END SOCIAL PROFILE -->					
+                </div><!-- END Col -->				
+            </div><!-- END ROW -->
+        </div><!-- END CONTAINER -->
+    </div> 	  
+    <!-- END NAVBAR -->	
+    <br>
+    <!-- START PORTFOLIOS -->
+    <section id="portfolio" class="portfolio_area section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h1>Software</h1>
+                <p>Showcasing my innovative software solutions.</p>
+            </div>			
+            <div class="row portfolio_item">														
+                <div class="col-xs-12 col-sm-12 col-lg-6 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s" data-wow-offset="0">		
+                    <div class="single_portfolio_design">
+                        <div class="port_img">
+                            <video controls class="img-fluid" alt="Doctor Patient Management System">
+                                <source src="assets/img/Dr Shrimali - Google Chrome 2025-07-13 15-11-33.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="port_content">
+                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" onclick="alert('Project Name: Doctor Patient Management System')">Doctor Patient Management System</a></h2>
+                            <a href="https://drshrimali.innovative-solutions.net.in/panel/index.php?page=auth_login&href=app_sms_edit" target="_blank" class="plus_btn"><span class="ti-plus"></span></a>
+                        </div>
+                    </div>
+                </div><!-- END COL -->	
+                <div class="col-xs-12 col-sm-12 col-lg-6 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s" data-wow-offset="0">		
+                    <div class="single_portfolio_design">
+                        <div class="port_img">
+                            <img src="assets/img/WhatsApp Image 2025-08-20 at 6.06.07 PM.jpeg" class="img-fluid" alt="Opticals Management System" />
+                        </div>
+                        <div class="port_content">
+                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectModal2" onclick="alert('Project Name: Opticals Management System')">Opticals Management System</a></h2>
+                            <a href="#" target="_blank" class="plus_btn"><span class="ti-plus"></span></a>
+                        </div>
+                    </div>
+                </div><!-- END COL -->		
+                
+                <div class="col-xs-12 col-sm-12 col-lg-6 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s" data-wow-offset="0">		
+                    <div class="single_portfolio_design">
+                        <div class="port_img">
+                            <img src="assets/img/WhatsApp Image 2025-08-20 at 6.08.56 PM.jpeg" class="img-fluid" alt="Angel One Demat System 2" />
+                        </div>
+                        <div class="port_content">
+                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectModal3" onclick="alert('Project Name: Angel One Demat System')">Angel One Demat System</a></h2>
+                            <a href="#" target="_blank" class="plus_btn"><span class="ti-plus"></span></a>
+                        </div>
+                    </div>
+                </div><!-- END COL -->	
+                
+                <!-- Overlay Modals -->
+                <div tabindex="0" class="modal fade" id="projectModal1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Project Overview</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <video controls class="img-fluid" alt="Doctor Patient Management System">
+                                    <source src="assets/img/Dr Shrimali - Google Chrome 2025-07-13 15-11-33.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <p>A simple web-based tool for doctors to manage patient records, appointments, and billing. Built with PHP & MySQL, it ensures secure, reliable, and mobile-friendly access. Saves time, enhances patient experience, and scales for small clinics.</p>
+                                <ul class="list-unstyled project-list">
+                                    <li><label>Technologies: </label> PHP, MySQL</li>
+                                    <li><label>Category: </label> Healthcare Management</li>
+                                    <li><label>Date: </label> 2025</li>
+                                    <li><label>Project URL: </label> <a href="https://lnkd.in/gfZmJa77" target="_blank">https://lnkd.in/gfZmJa77</a></li>
+                                </ul>
+                            </div>
+                        </div><!-- /.modal-content -->
+                    </div><!-- /.modal-dialog -->
+                </div><!-- /.END MODAL -->
+                <div tabindex="0" class="modal fade" id="projectModal2">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Project Overview</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <img src="assets/img/WhatsApp Image 2025-08-20 at 6.06.07 PM.jpeg" class="img-fluid" alt="Opticals Management System"/>
+                                <p>A web-based tool for optical shops. Doctors recommend glasses, patients buy them, and doctors earn commissions (e.g., 15%) per purchase. Opticians set commission rates via a secure admin panel. Built with PHP, MySQL, HTML, CSS, and JavaScript, it tracks orders and inventory and integrates with payment systems.</p>
+                                <ul class="list-unstyled project-list">
+                                    <li><label>Technologies: </label> PHP, MySQL, HTML, CSS, JavaScript</li>
+                                    <li><label>Category: </label> E-Commerce</li>
+                                    <li><label>Date: </label> 2025</li>
+                                    <li><label>Project URL: </label> <a href="https://drshrimali.innovative-solutions.net.in/panel/index.php?page=auth_login&href=app_sms_edit" target="_blank">Doctor Patient Management System</a></li>
+                                </ul>
+                            </div>
+                        </div><!-- /.modal-content -->
+                    </div><!-- /.modal-dialog -->
+                </div><!-- /.END MODAL -->
+                <div tabindex="0" class="modal fade" id="projectModal3">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Project Overview</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <img src="assets/img/WhatsApp Image 2025-08-20 at 6.06.05 PM.jpeg" class="img-fluid" alt="Angel One Demat System"/>
+                                <p>A web-based platform for managing investments in stocks, mutual funds, ETFs, bonds, and IPOs, with an affiliate marketing system and educational courses. Built during an internship at Rudram Solutions. <br><br> <strong>Key Features:</strong> <br> - Investment Management: Trade and track various securities. <br> - Stock Trading Courses: Beginner, intermediate, and advanced courses. <br> - Affiliate Referral Program: Earn 44% commission on referred clients' fees. <br> - Real-Time Tracking: Monitors clicks, conversions, and portfolio performance. <br> - Secure and Paperless: Fast KYC with encryption and two-factor authentication. <br><br> <strong>Technology:</strong> <br> - Frontend: HTML5, CSS3, JavaScript (React.js/Angular). <br> - Backend: PHP, Node.js, Laravel/Express.js. <br> - Database: MySQL/PostgreSQL. <br> - Hosting: AWS/Google Cloud. <br><br> <strong>Benefits:</strong> <br> - Free demat account with zero brokerage on equity delivery. <br> - Educational courses for confident trading. <br> - 44% referral commission with network marketing model.</p>
+                                <ul class="list-unstyled project-list">
+                                    <li><label>Technologies: </label> HTML5, CSS3, JavaScript, PHP, Node.js, MySQL</li>
+                                    <li><label>Category: </label> FinTech</li>
+                                    <li><label>Date: </label> 2025</li>
+                                    <li><label>Project URL: </label> <a href="#" target="_blank">Angelone</a></li>
+                                </ul>
+                            </div>
+                        </div><!-- /.modal-content -->
+                    </div><!-- /.modal-dialog -->
+                </div><!-- /.END MODAL -->
+            </div><!-- / END ROW -->
+        </div><!-- END CONTAINER -->
+    </section>	
+    <!-- END PORTFOLIOS -->
+    <!-- Bootstrap JS (required for modals) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
